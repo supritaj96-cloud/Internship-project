@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Event Management</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+
+<!--Navbar -->
+<nav class="bg-blue-800 text-white shadow">
+  <div class="container mx-auto flex justify-between items-center px-5 py-3">
+    <a href="#" class="flex items-center space-x-2">
+  <img src="data:image/jpeg;base64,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" alt="Logo" class="h-12 w-12 rounded-full object-cover"">
+  <span class="text-2xl font-bold"> SRMCEM</span>
+</a>
+
+    <button onclick="toggleMenu()" class="md:hidden text-white">
+      ☰
+    </button>
+    <ul id="desktopMenu" class="hidden md:flex space-x-5">
+      <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+      <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+      <li><a href="#events" class="hover:text-yellow-300">Events</a></li>
+      <li><a href="#signup" class="hover:text-yellow-300">Signup</a></li>
+      <li><a href="" class="hover:text-yellow-300">Login</a></li>
+      <li><a href="logout.html" class="hover:text-yellow-300">Logout</a></li>
+    </ul>
+  </div>
+  <ul id="mobileMenu" class="md:hidden hidden bg-blue-600 px-6 pb-4 space-y-2">
+    <li><a href="#home" class="block">Home</a></li>
+    <li><a href="#about" class="block">About</a></li>
+    <li><a href="#events" class="block">Events</a></li>
+    <li><a href="#signup" class="block">Signup</a></li>
+    <li><a href="{% url 'login'%}" class="block">Login</a></li>
+    <li><a href="logout.html" class="block">logout</a></li>
+  </ul>
+</nav>
+
+<!-- Hero Section -->
+<!-- <section id="home" class="bg-[url("events/templates/events/Garbaimg.jpeg")] bg-cover bg-center text-white text-center py-20">
+  <div class="bg-black bg-opacity-50 p-10 rounded-lg inline-block">
+  <h1 class="text-4xl md:text-6xl font-bold">Annual College Fest 2025</h1>
+  <p class="mt-4 text-lg">Celebrate talent, culture, and innovation</p>
+  <a href="#events" class="mt-6 inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg shadow hover:bg-yellow-500">
+    View Events
+  </a>
+</section> -->
+<!----------------------------------------------------------------------------------------------------------------------------------->
+<!-- <section id="home" class="relative w-full h-screen">
+    
+    <img src="https://travel-blog.happyeasygo.com/wp-content/uploads/2024/10/Garba-Ahmedabad.png" alt="College Fest" class="w-full h-full object-cover">
+
+    
+    <div class="absolute inset-0 flex flex-col justify-center items-center text-white bg-black bg-opacity-40">
+        <h1 class="text-4xl md:text-6xl font-bold">Annual College Fest 2025</h1>
+        <p class="mt-4 text-lg md:text-xl">Celebrate talent, culture, and innovation</p>
+        <a href="#events" class="mt-6 inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg shadow hover:bg-yellow-500">
+            View Events
+        </a>
+    </div>
+</section> -->
+<!--------------------------------------------------------------------------------------------------------------------------->
+<!-- Hero Section -->
+<section id="home" class="relative w-full h-[450px]">
+    <!-- Background Image -->
+    <img src="https://travel-blog.happyeasygo.com/wp-content/uploads/2024/10/Garba-Ahmedabad.png" alt="College Fest" class="w-full h-full object-cover">
+
+    <!-- Dark Overlay + Text -->
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-center text-white">
+        <h1 class="text-4xl md:text-6xl font-bold">Annual College Fest 2025</h1>
+        <p class="mt-4 text-lg md:text-xl">Celebrate talent, culture, and innovation</p>
+        <a href="#events" class="mt-6 inline-block bg-yellow-400 text-black px-6 py-3 rounded-lg shadow hover:bg-yellow-500">
+            View Events
+        </a>
+    </div>
+</section>
+
+<!-- About-->
+<section id="about" class="container mx-auto px-6 py-16 text-center">
+  <h2 class="text-3xl font-bold mb-6">About the Fest</h2>
+  <p class="text-gray-700 leading-relaxed max-w-2xl mx-auto">
+   <b> Where Creativity Meets Competition!</b><br>
+   Welcome to SRMCEM Annual Fest – a celebration where talent meets innovation, fun meets challenge, and young minds converge to create unforgettable memories!
+   <br>
+
+This isn’t just a festival; it’s a platform to showcase your creativity, skills, and passion. From thrilling technical competitions that push your problem-solving abilities, to cultural extravaganzas where music, dance, and drama come alive, there’s something for everyone.
+
+Our fest is designed to bring together students, innovators, and dreamers under one roof, fostering collaboration, inspiration, and pure excitement. Whether you’re a tech enthusiast, an artist, a coder, a performer, or simply someone who loves to experience the buzz of college life, this event is your stage to shine.
+<br>
+At SRMCEM, we believe that learning doesn’t stop in the classroom. The fest complements our dynamic curriculum, encouraging students to think creatively, work in teams, and apply knowledge in real-world challenges—all while having a blast!
+  </p>
+</section>
+
+<!--Events -->
+<section id="events" class="bg-gray-100 py-12">
+  <div class="container mx-auto px-4">
+    <h2 class="text-4xl font-bold text-center mb-8">Annual College Fest Schedule</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      
+      <!-- Day 1 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://www.hypresslive.com/wp-content/uploads/2022/10/women-in-tech.jpeg" alt="Day 1 Event" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 1: Tech Extravaganza</h3>
+          <p class="text-gray-700">Kickstart with coding challenges, robotics, and innovation contests. Show off your technical genius and win exciting prizes!</p>
+        </div>
+      </div>
+
+      <!-- Day 2 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://i.pinimg.com/736x/7c/c7/e8/7cc7e86d091a5a89f5acb385efa2ecad.jpg" alt="Day 2 Event" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 2: Cultural Fiesta</h3>
+          <p class="text-gray-700">Dance, drama, music, and arts take the stage. Experience the colors of talent and creativity like never before!</p>
+        </div>
+      </div>
+
+      <!-- Day 3 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://mitwpu.edu.in/uploads/images/SportsFacilities04.webp" alt="Day 3 Event" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 3: Sports & Adventure Day</h3>
+          <p class="text-gray-700">From indoor games to outdoor challenges, this day is packed with sports competitions, fun races, and team-building activities. Push your limits, enjoy friendly competition, and create memorable moments with peers.</p>
+        </div>
+      </div>
+
+      <!-- Day 4 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCgI0xZONEG7DLifUr2gnyPX6CDTztyZkAVg&s" alt="Day 4 Event" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 4: Innovation & Startup Challenge </h3>
+          <p class="text-gray-700">A platform for budding innovators! Students pitch their creative ideas, technical projects, or startup concepts in front of judges. It’s a chance to innovate, impress, and even win exciting rewards.</p>
+        </div>
+      </div>
+
+      <!-- Day 5 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://travel-blog.happyeasygo.com/wp-content/uploads/2024/10/Garba-Ahmedabad.png" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 5: Navratri Night – Dandiya & Garba Extravaganza</h3>
+          <p class="text-gray-700">Celebrate the vibrant spirit of Navratri with a night full of Dandiya and Garba dances, colorful costumes, and traditional music. Show off your dance moves, enjoy group performances, and feel the festive energy of togetherness!</p>
+        </div>
+      </div>
+
+      <!-- Day 6 -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:scale-105 transition transform duration-300">
+        <img src="https://www.adobe.com/lu_en/creativecloud/photography/discover/media_15955bf89f635a586d897b5c35f7a447b495f6ed7.jpg?width=1200&format=pjpg&optimize=medium" alt="Day 6 Event" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold mb-2">Day 6: Grand Finale & Fun</h3>
+          <p class="text-gray-700">A mix of competitions, performances, and celebrations. Close the fest with laughter, memories, and awards!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Signup -->
+<section id="signup" class="container mx-auto px-6 py-16">
+  <h2 class="text-3xl font-bold text-center mb-6">Signup</h2>
+  <form class="max-w-lg mx-auto bg-white shadow-md rounded-lg p-8">
+    <input type="text" placeholder="Username" class="w-full mb-4 p-3 border rounded">
+    <input type="email" placeholder="Email" class="w-full mb-4 p-3 border rounded">
+    <input type="password" placeholder="password" class="w-full mb-4 p-3 border rounded">
+    <button type="submit" class="w-full bg-blue-700 text-white py-3 rounded-lg hover:bg-blue-800">
+      Submit
+    </button>
+  </form>
+</section>
+
+<!--Footer--> 
+<footer class="bg-blue-800 text-white text-center py-4">
+  <p>© 2025 College Fest | Designed by Students</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("mobileMenu").classList.toggle("hidden");
+  }
+</script>
+
+</body>
+</html>
